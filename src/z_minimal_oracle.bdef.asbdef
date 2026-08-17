@@ -1,0 +1,10 @@
+unmanaged implementation in class zbp_minimal_oracle unique;
+strict(2);
+
+define behavior for Z_MINIMAL_ORACLE alias OracleState
+lock master
+authorization master ( global )
+{
+  field ( readonly ) StateId;
+  static function GetProcessState result [1] ZA_MINIMAL_ORACLE_RES;
+}

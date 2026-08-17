@@ -1,0 +1,4 @@
+@EndUserText.label: 'Minimal Oracle Service Definition'
+define service ZSD_MINIMAL_ORACLE {
+  expose Z_MINIMAL_ORACLE as OracleState;
+}

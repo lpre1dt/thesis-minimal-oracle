@@ -1,0 +1,5 @@
+CLASS zbp_minimal_oracle DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF z_minimal_oracle.
+ENDCLASS.
+
+CLASS zbp_minimal_oracle IMPLEMENTATION.
+ENDCLASS.
